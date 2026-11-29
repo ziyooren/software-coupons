@@ -4,7 +4,7 @@
 >
 > 🎟 **优惠码 `PCOIC`**：Windows / Microsoft 365 专享 **9 折**，比 PCALL 更划算
 >
-> 最后更新：2026-11-23
+> 最后更新：2026-11-29
 
 在[数码荔枝](https://lizhi.shop/?cid=getxya4c&utm_medium=8r26xcug)买正版软件，结算时填写优惠码直接立减。
 
@@ -24,15 +24,15 @@
 
 ## 🔥 出单 Top 5
 
-> 数据来自数码荔枝推广后台导出表（2026-11-01 ~ 2026-11-23），每周更新。
+> 数据来自数码荔枝推广后台导出表（2026-11-01 ~ 2026-11-29），每周更新。
 
 | 排名 | 软件 | 销量 |
 | --- | --- | --- |
-| 1 | [Typora](#typora) | 35 单 |
-| 2 | [Mole](#mole) | 31 单 |
-| 3 | [PixPin](#pixpin) | 24 单 |
-| 4 | [Microsoft 365 拼车](#microsoft-365) | 14 单 |
-| 5 | [Windows 11](#windows-11) | 10 单 |
+| 1 | [Typora](#typora) | 37 单 |
+| 2 | [Mole](#mole) | 33 单 |
+| 3 | [PixPin](#pixpin) | 25 单 |
+| 4 | [Microsoft 365 拼车](#microsoft-365) | 17 单 |
+| 5 | [FluxDown](#fluxdown) | 15 单 |
 
 ## ⚡ 速查表
 
@@ -64,8 +64,9 @@
 | [BandiView](#bandiview) | Windows 图像查看器（RAW / HDR） | ¥223.25 | `PCALL` |
 | [Cubox Pro](#cubox-pro) | 多平台知识管理（一年高级会员） | ¥93.10 | `PCALL` |
 | [沉浸式翻译](#沉浸式翻译) | 双语对照翻译（Pro 年度会员） | ¥550.62 | `PCALL` |
+| [FluxDown](#fluxdown) | 多协议下载管理器（专业版） | ¥65.55 | `PCALL` |
 
-*用码价为 2026-10-19 逐款核实，Listary Pro 为 2026-11-02、BandiView 为 2026-11-09、Gety 为 2026-11-11、Mole 与 Directory Opus 13 为 2026-11-14、Cubox Pro 与沉浸式翻译为 2026-11-16 核实（页面实时价为准），优惠码长期有效；Gety 不适用优惠码。*
+*用码价为 2026-10-19 逐款核实，Listary Pro 为 2026-11-02、BandiView 为 2026-11-09、Gety 为 2026-11-11、Mole 与 Directory Opus 13 为 2026-11-14、Cubox Pro 与沉浸式翻译为 2026-11-16、FluxDown 为 2026-11-29 核实（页面实时价为准），优惠码长期有效；Gety 不适用优惠码。*
 
 ## 目录
 
@@ -83,7 +84,7 @@
 
 ### ⬇️ 下载工具
 
-[IDM](#idm) · [Downie 4](#downie-4)
+[IDM](#idm) · [Downie 4](#downie-4) · [FluxDown](#fluxdown)
 
 ### 🛠️ 开发工具
 
@@ -346,6 +347,16 @@ Windows 上的专业图像查看器：RAW、HEIC、WebP、AVIF 这些新格式�
 - 💰 Pro 年度会员数码荔枝价 ¥579.60，用码 `PCALL` 后 **¥550.62**（2026-11-16 验证）
 - 🎟 优惠码 `PCALL`，全场 9.5 折
 - 📖 [完整版评测 + 购买激活教程](https://lizhi.pcoic.com/blog/immersive-translate-discount-guide.html)
+
+---
+
+### FluxDown
+
+Rust 编写的跨平台多协议下载管理器：HTTP、BT、磁力、流媒体走同一条队列，动态分段加速加断点续传，Windows、macOS、Linux、Android 都能用，还能部署在 NAS 上远程派任务。免费版核心下载功能齐全，专业版多出多设备同步和不限设备。
+
+- 💰 专业版数码荔枝价 ¥69（限时促销，原价 ¥125），用码 `PCALL` 后 **¥65.55**（2026-11-29 验证）
+- 🎟 优惠码 `PCALL`，全场 9.5 折
+- 📖 [完整版评测 + 购买激活教程](https://lizhi.pcoic.com/blog/fluxdown-discount-guide.html)
 
 ---
 
