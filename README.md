@@ -4,17 +4,17 @@
 >
 > 🎟 **优惠码 `PCOIC`**：Windows / Microsoft 365 专享 **9 折**，比 PCALL 更划算
 >
-> 最后更新：2026-11-29
+> 最后更新：2026-12-05
 
 在[数码荔枝](https://lizhi.shop/?cid=getxya4c&utm_medium=8r26xcug)买正版软件，结算时填写优惠码直接立减。
 
 **和别家不一样的地方**：我们的优惠码是长期有效的。网上很多"限时优惠码"，下单时才发现已经过期，我们的不会。
 
-## 🎉 双11优惠返场（2026年11月）
+## 🎉 本月促销（Monthly Deals）
 
-双 11 过去了，但有 **148 款软件**继续享受优惠——没入手的不用后悔，这一轮返场把该留的折扣都留了下来。返场清单和实时价格以活动页显示为准，同样可叠加优惠码（`PCALL` 9.5 折，微软产品用 `PCOIC` 9 折）。
+数码荔枝的每月促销专区，清单和实时价格以活动页显示为准，同样可叠加优惠码（`PCALL` 9.5 折，微软产品用 `PCOIC` 9 折）。
 
-👉 [返场入口](https://www.pcoic.com/click/lizhi-site/current-offer-2)
+👉 [本月促销入口](https://www.pcoic.com/click/lizhi-site/current-offer-2)
 
 ## 优惠码怎么用
 
