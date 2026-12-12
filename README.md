@@ -4,17 +4,19 @@
 >
 > 🎟 **优惠码 `PCOIC`**：Windows / Microsoft 365 专享 **9 折**，比 PCALL 更划算
 >
-> 最后更新：2026-12-07
+> 最后更新：2026-12-12
 
 在[数码荔枝](https://lizhi.shop/?cid=getxya4c&utm_medium=8r26xcug)买正版软件，结算时填写优惠码直接立减。
 
 **和别家不一样的地方**：我们的优惠码是长期有效的。网上很多"限时优惠码"，下单时才发现已经过期，我们的不会。
 
-## 🎉 本月促销（Monthly Deals）
+## 🎉 双 12 年末狂欢（12 月 10 日 – 12 月 25 日）
 
-数码荔枝的每月促销专区，清单和实时价格以活动页显示为准，同样可叠加优惠码（`PCALL` 9.5 折，微软产品用 `PCOIC` 9 折）。
+数码荔枝双 12 专场共 35 款软件参与，多数 7 折、低至 6 折。活动价之上还能叠加优惠码：`PCALL` 全场 9.5 折，微软产品用 `PCOIC` 9 折，结算页输入即时生效。
 
-👉 [本月促销入口](https://www.pcoic.com/click/lizhi-site/current-offer-2)
+本仓库收录里参与双 12 的有：[Fences 7](#fences-7) 永久版活动价 ¥83.3、叠码后 ¥79.14；[Eagle（EagleFiler）](#eagle) 个人版活动价 ¥171.50、叠码后 ¥162.92；[DisplayBuddy](#displaybuddy) 单设备 Mac 版活动价 ¥69.30、叠码后 ¥65.84。清单和实时价格以活动页显示为准。
+
+👉 [双 12 活动入口](https://www.pcoic.com/click/lizhi-site/1212-2)
 
 ## 优惠码怎么用
 
@@ -38,7 +40,7 @@
 
 | 软件 | 一句话 | 用码价 | 优惠码 |
 | --- | --- | --- | --- |
-| [DisplayBuddy](#displaybuddy) | Mac / Win 外接显示器控制 | ¥56.05 | `PCALL` |
+| [DisplayBuddy](#displaybuddy) | Mac / Win 外接显示器控制（双 12 活动价） | ¥65.84 | `PCALL` |
 | [Gety](#gety) | 本地 AI 文件搜索 | ¥899 | 不适用 |
 | [PixPin](#pixpin) | 长截图 / 贴图 / 标注 | ¥185.25 | `PCALL` |
 | [Typora](#typora) | 跨平台 Markdown 写作 | ¥84.55 | `PCALL` |
@@ -53,20 +55,20 @@
 | [Bandizip](#bandizip) | 解压缩工具（专业版） | ¥189.05 | `PCALL` |
 | [Parallels Desktop](#parallels-desktop) | Mac 虚拟机（一年个人标准版） | ¥260.3 | `PCALL` |
 | [AlDente Pro](#aldente-pro) | MacBook 电池管理（永久版） | ¥147.25 | `PCALL` |
-| [Fences 6](#fences-6) | Windows 桌面整理（永久版） | ¥113.05 | `PCALL` |
+| [Fences 7](#fences-7) | Windows 桌面整理（永久版，双 12 活动价） | ¥79.14 | `PCALL` |
 | [Directory Opus 13](#directory-opus-13) | 文件管理器（中国版） | ¥179.55 | `PCALL` |
 | [Process Lasso](#process-lasso) | Windows 进程优化（永久版） | ¥113.05 | `PCALL` |
 | [Sandboxie Plus](#sandboxie-plus) | 沙盒隔离（永久三设备） | ¥464.55 | `PCALL` |
-| [Mole](#mole) | Mac 清理维护（永久双设备版） | ¥113.05 | `PCALL` |
-| [Eagle](#eagle) | 素材管理归档（个人版） | ¥232.75 | `PCALL` |
+| [Mole](#mole) | Mac 清理维护（永久双设备版） | ¥118.75 | `PCALL` |
+| [Eagle](#eagle) | 素材管理归档（个人版，双 12 活动价） | ¥162.92 | `PCALL` |
 | [Navicat](#navicat) | 数据库管理（Premium 永久非商业） | ¥6353.6 | `PCALL` |
 | [Listary Pro](#listary-pro) | Windows 文件搜索启动 | ¥93.10 | `PCALL` |
 | [BandiView](#bandiview) | Windows 图像查看器（RAW / HDR） | ¥223.25 | `PCALL` |
 | [Cubox Pro](#cubox-pro) | 多平台知识管理（一年高级会员） | ¥93.10 | `PCALL` |
 | [沉浸式翻译](#沉浸式翻译) | 双语对照翻译（Pro 年度会员） | ¥550.62 | `PCALL` |
-| [FluxDown](#fluxdown) | 多协议下载管理器（专业版） | ¥65.55 | `PCALL` |
+| [FluxDown](#fluxdown) | 多协议下载管理器（专业版） | ¥118.75 | `PCALL` |
 
-*用码价为 2026-10-19 逐款核实，Listary Pro 为 2026-11-02、BandiView 为 2026-11-09、Gety 为 2026-11-11、Mole 与 Directory Opus 13 为 2026-11-14、Cubox Pro 与沉浸式翻译为 2026-11-16、FluxDown 为 2026-11-29 核实（页面实时价为准），优惠码长期有效；Gety 不适用优惠码。*
+*用码价为 2026-10-19 逐款核实，Listary Pro 为 2026-11-02、BandiView 为 2026-11-09、Gety 为 2026-11-11、Directory Opus 13 为 2026-11-14、Cubox Pro 与沉浸式翻译为 2026-11-16 核实；DisplayBuddy、Fences 7、Eagle、Mole、FluxDown 为 2026-12-12 对照专题页核实，其中 DisplayBuddy、Fences 7、Eagle 为双 12 活动价（至 2026-12-25，活动结束后以页面实时价为准）。优惠码长期有效；Gety 不适用优惠码。*
 
 ## 目录
 
@@ -76,7 +78,7 @@
 
 ### 🖥️ 系统工具
 
-[DisplayBuddy](#displaybuddy) · [Windows 11](#windows-11) · [AdGuard](#adguard) · [Bandizip](#bandizip) · [Parallels Desktop](#parallels-desktop) · [AlDente Pro](#aldente-pro) · [Fences 6](#fences-6) · [Directory Opus 13](#directory-opus-13) · [Process Lasso](#process-lasso) · [Sandboxie Plus](#sandboxie-plus) · [Mole](#mole)
+[DisplayBuddy](#displaybuddy) · [Windows 11](#windows-11) · [AdGuard](#adguard) · [Bandizip](#bandizip) · [Parallels Desktop](#parallels-desktop) · [AlDente Pro](#aldente-pro) · [Fences 7](#fences-7) · [Directory Opus 13](#directory-opus-13) · [Process Lasso](#process-lasso) · [Sandboxie Plus](#sandboxie-plus) · [Mole](#mole)
 
 ### 📄 PDF 与文档
 
@@ -96,7 +98,7 @@
 
 Mac / Windows 双平台的外接显示器控制软件，用 DDC 协议直接控制显示器硬件参数——亮度、对比度、音量、输入源全在菜单栏里调，再也不用弯腰摸显示器背面的实体按键。支持多屏同步、预设场景一键切换、按日出日落定时调节，一次买断、终身免费更新。
 
-- 💰 数码荔枝价 ¥59，用码 `PCALL` 后 **¥56.05**（2026-09-30 验证）
+- 💰 单设备 Mac 版双 12 活动价 ¥69.30（原价 ¥99，至 2026-12-25），用码 `PCALL` 后 **¥65.84**（2026-12-12 验证）
 - 📖 [完整版评测 + 购买激活教程](https://lizhi.pcoic.com/blog/displaybuddy-discount-guide.html)
 
 ---
@@ -241,11 +243,11 @@ MacBook 电池健康管理：自定义充电上限、主动放电、航行模式
 
 ---
 
-### Fences 6
+### Fences 7
 
 Windows 桌面图标整理鼻祖：桌面围栏分区、自动归类规则（新文件自动归位）、文件夹门户（桌面直显文件夹内容）、多桌面页面、布局快照。跟免费/便宜的整理工具比，贵在"有没有"而非"好不好"。
 
-- 💰 永久版数码荔枝价 ¥119，用码 `PCALL` 后 **¥113.05**（2026-10-19 验证）
+- 💰 永久版双 12 活动价 ¥83.30（原价 ¥119，至 2026-12-25），用码 `PCALL` 后 **¥79.14**；1 年版活动价 ¥34.30，叠码后 ¥32.58（2026-12-12 验证）
 - 🎟 优惠码 `PCALL`，全场 9.5 折
 - 📖 [完整版评测 + 购买激活教程](https://lizhi.pcoic.com/blog/fences-6-discount-guide.html)
 
@@ -285,7 +287,7 @@ Windows 轻量沙盒：来路不明的软件丢进去跑、游戏多开、测试
 
 原生 macOS 清理与系统工具：清理、软件管理、系统维护、磁盘分析、状态监控集中在一个窗口；先预览后删除、白名单保护，不后台驻留。永久双设备版，2 台 Mac、含后续更新，支持 macOS 14 及以上。
 
-- 💰 永久双设备版数码荔枝价 ¥119，用码 `PCALL` 后 **¥113.05**（2026-11-14 验证）
+- 💰 永久双设备版数码荔枝价 ¥125，用码 `PCALL` 后 **¥118.75**（2026-12-12 验证）
 - 🎟 优惠码 `PCALL`，全场 9.5 折
 - 📖 [完整版评测 + 购买激活教程](https://lizhi.pcoic.com/blog/mole-discount-guide.html)
 
@@ -295,7 +297,7 @@ Windows 轻量沙盒：来路不明的软件丢进去跑、游戏多开、测试
 
 macOS 专用资料归档库（EagleFiler）：网页、邮件、PDF、文档一键归档，全文检索；开放式文件结构——库就是普通文件夹，软件哪天不更新了文件照样能用，这是敢把多年资料放进去的前提。
 
-- 💰 个人版数码荔枝价 ¥245，用码 `PCALL` 后 **¥232.75**（2026-10-19 验证）
+- 💰 个人版双 12 活动价 ¥171.50（原价 ¥245，至 2026-12-25），用码 `PCALL` 后 **¥162.92**（2026-12-12 验证）
 - 🎟 优惠码 `PCALL`，全场 9.5 折
 - 📖 [完整版评测 + 购买激活教程](https://lizhi.pcoic.com/blog/eagle-discount-guide.html)
 
@@ -354,7 +356,7 @@ Windows 上的专业图像查看器：RAW、HEIC、WebP、AVIF 这些新格式�
 
 Rust 编写的跨平台多协议下载管理器：HTTP、BT、磁力、流媒体走同一条队列，动态分段加速加断点续传，Windows、macOS、Linux、Android 都能用，还能部署在 NAS 上远程派任务。免费版核心下载功能齐全，专业版多出多设备同步和不限设备。
 
-- 💰 专业版数码荔枝价 ¥69（限时促销，原价 ¥125），用码 `PCALL` 后 **¥65.55**（2026-11-29 验证）
+- 💰 专业版数码荔枝价 ¥125，用码 `PCALL` 后 **¥118.75**（2026-12-12 验证；此前 ¥69 限时促销已于 2026-12-11 结束）
 - 🎟 优惠码 `PCALL`，全场 9.5 折
 - 📖 [完整版评测 + 购买激活教程](https://lizhi.pcoic.com/blog/fluxdown-discount-guide.html)
 
