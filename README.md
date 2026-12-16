@@ -4,7 +4,7 @@
 >
 > 🎟 **优惠码 `PCOIC`**：Windows / Microsoft 365 专享 **9 折**，比 PCALL 更划算
 >
-> 最后更新：2026-12-12
+> 最后更新：2026-12-16
 
 在[数码荔枝](https://lizhi.shop/?cid=getxya4c&utm_medium=8r26xcug)买正版软件，结算时填写优惠码直接立减。
 
@@ -26,15 +26,15 @@
 
 ## 🔥 出单 Top 5
 
-> 数据来自数码荔枝推广后台导出表（2026-11-10 ~ 2026-12-07，滚动 4 周），每周更新。
+> 数据来自数码荔枝推广后台导出表（2026-11-17 ~ 2026-12-15，滚动 4 周），每周更新。
 
 | 排名 | 软件 | 销量 |
 | --- | --- | --- |
-| 1 | [Typora](#typora) | 25 单 |
-| 2 | [FluxDown](#fluxdown) | 21 单 |
-| 3 | [Mole](#mole) | 19 单 |
-| 4 | [PixPin](#pixpin) | 11 单 |
-| 5 | [Microsoft 365 拼车](#microsoft-365) | 11 单 |
+| 1 | [FluxDown](#fluxdown) | 30 单 |
+| 2 | [Typora](#typora) | 24 单 |
+| 3 | [Mole](#mole) | 16 单 |
+| 4 | [Microsoft 365 拼车](#microsoft-365) | 13 单 |
+| 5 | [Fences 7](#fences-7) | 10 单 |
 
 ## ⚡ 速查表
 
@@ -56,6 +56,7 @@
 | [Parallels Desktop](#parallels-desktop) | Mac 虚拟机（一年个人标准版） | ¥260.3 | `PCALL` |
 | [AlDente Pro](#aldente-pro) | MacBook 电池管理（永久版） | ¥147.25 | `PCALL` |
 | [Fences 7](#fences-7) | Windows 桌面整理（永久版，双 12 活动价） | ¥79.14 | `PCALL` |
+| [Start11](#start11) | Win11 开始菜单还原经典样式（单设备，双 12 活动价） | ¥29.64 | `PCALL` |
 | [Directory Opus 13](#directory-opus-13) | 文件管理器（中国版） | ¥179.55 | `PCALL` |
 | [Process Lasso](#process-lasso) | Windows 进程优化（永久版） | ¥113.05 | `PCALL` |
 | [Sandboxie Plus](#sandboxie-plus) | 沙盒隔离（永久三设备） | ¥464.55 | `PCALL` |
@@ -68,7 +69,7 @@
 | [沉浸式翻译](#沉浸式翻译) | 双语对照翻译（Pro 年度会员） | ¥550.62 | `PCALL` |
 | [FluxDown](#fluxdown) | 多协议下载管理器（专业版） | ¥118.75 | `PCALL` |
 
-*用码价为 2026-10-19 逐款核实，Listary Pro 为 2026-11-02、BandiView 为 2026-11-09、Gety 为 2026-11-11、Directory Opus 13 为 2026-11-14、Cubox Pro 与沉浸式翻译为 2026-11-16 核实；DisplayBuddy、Fences 7、Eagle、Mole、FluxDown 为 2026-12-12 对照专题页核实，其中 DisplayBuddy、Fences 7、Eagle 为双 12 活动价（至 2026-12-25，活动结束后以页面实时价为准）。优惠码长期有效；Gety 不适用优惠码。*
+*用码价为 2026-10-19 逐款核实，Listary Pro 为 2026-11-02、BandiView 为 2026-11-09、Gety 为 2026-11-11、Directory Opus 13 为 2026-11-14、Cubox Pro 与沉浸式翻译为 2026-11-16 核实；DisplayBuddy、Fences 7、Eagle、Mole、FluxDown 为 2026-12-12 对照专题页核实，Start11 为 2026-12-16 产品页核实，其中 DisplayBuddy、Fences 7、Eagle、Start11 为双 12 活动价（至 2026-12-25，活动结束后以页面实时价为准）。优惠码长期有效；Gety 不适用优惠码。*
 
 ## 目录
 
@@ -78,7 +79,7 @@
 
 ### 🖥️ 系统工具
 
-[DisplayBuddy](#displaybuddy) · [Windows 11](#windows-11) · [AdGuard](#adguard) · [Bandizip](#bandizip) · [Parallels Desktop](#parallels-desktop) · [AlDente Pro](#aldente-pro) · [Fences 7](#fences-7) · [Directory Opus 13](#directory-opus-13) · [Process Lasso](#process-lasso) · [Sandboxie Plus](#sandboxie-plus) · [Mole](#mole)
+[DisplayBuddy](#displaybuddy) · [Windows 11](#windows-11) · [AdGuard](#adguard) · [Bandizip](#bandizip) · [Parallels Desktop](#parallels-desktop) · [AlDente Pro](#aldente-pro) · [Fences 7](#fences-7) · [Start11](#start11) · [Directory Opus 13](#directory-opus-13) · [Process Lasso](#process-lasso) · [Sandboxie Plus](#sandboxie-plus) · [Mole](#mole)
 
 ### 📄 PDF 与文档
 
@@ -250,6 +251,16 @@ Windows 桌面图标整理鼻祖：桌面围栏分区、自动归类规则（新
 - 💰 永久版双 12 活动价 ¥83.30（原价 ¥119，至 2026-12-25），用码 `PCALL` 后 **¥79.14**；1 年版活动价 ¥34.30，叠码后 ¥32.58（2026-12-12 验证）
 - 🎟 优惠码 `PCALL`，全场 9.5 折
 - 📖 [完整版评测 + 购买激活教程](https://lizhi.pcoic.com/blog/fences-6-discount-guide.html)
+
+---
+
+### Start11
+
+Stardock 出品，和 Fences 同厂。把 Win11 开始菜单换回 Win7 / Win10 / Win11 经典样式，磁贴回归、任务栏可挪位置可分组，菜单里还能塞日历、便签等小组件。v3.0 是刚更新的大版本。一次买断，支持 Win10 / Win11，界面有简体中文。
+
+- 💰 单设备版双 12 活动价 ¥31.2（原价 ¥39，至 2026-12-25），用码 `PCALL` 后 **¥29.64**；五设备版活动价 ¥63.2（原价 ¥79），叠码后 ¥60.04（2026-12-16 验证）
+- 🎟 优惠码 `PCALL`，全场 9.5 折
+- 📖 [优惠码合集 + 购买入口](https://lizhi.pcoic.com/)
 
 ---
 
