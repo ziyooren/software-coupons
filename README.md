@@ -4,7 +4,7 @@
 >
 > 🎟 **优惠码 `PCOIC`**：Windows / Microsoft 365 专享 **9 折**，比 PCALL 更划算
 >
-> 最后更新：2026-12-16
+> 最后更新：2026-12-21
 
 在[数码荔枝](https://lizhi.shop/?cid=getxya4c&utm_medium=8r26xcug)买正版软件，结算时填写优惠码直接立减。
 
@@ -26,15 +26,15 @@
 
 ## 🔥 出单 Top 5
 
-> 数据来自数码荔枝推广后台导出表（2026-11-17 ~ 2026-12-15，滚动 4 周），每周更新。
+> 数据来自数码荔枝推广后台导出表（2026-11-24 ~ 2026-12-20，滚动 4 周），每周更新。
 
 | 排名 | 软件 | 销量 |
 | --- | --- | --- |
 | 1 | [FluxDown](#fluxdown) | 30 单 |
-| 2 | [Typora](#typora) | 24 单 |
-| 3 | [Mole](#mole) | 16 单 |
-| 4 | [Microsoft 365 拼车](#microsoft-365) | 13 单 |
-| 5 | [Fences 7](#fences-7) | 10 单 |
+| 2 | [Typora](#typora) | 20 单 |
+| 3 | [Mole](#mole) | 14 单 |
+| 4 | [Fences 7](#fences-7) | 11 单 |
+| 5 | [Microsoft 365 拼车](#microsoft-365) | 10 单 |
 
 ## ⚡ 速查表
 
